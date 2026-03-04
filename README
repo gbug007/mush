@@ -1,0 +1,11 @@
+Name: Grady Schneider (goschnei)
+
+Special instructions:
+Nope
+
+Anything else:
+For some reason, when I run mush2 with an input file, it has a null command
+(because I have an extra newline). Your version doesn't do this. Other than that,
+it seems to pretty much match the behavior for the commands I tested. I also leave
+the file descriptor from the output redirect open, which you should be aware of when
+you're testing. I don't think it causes any problems, but who knows.
